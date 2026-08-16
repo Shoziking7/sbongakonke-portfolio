@@ -1,0 +1,12 @@
+{
+  "name": "sbongakonke-shozi-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Sbongakonke Shozi — ICT student, IT Support / Networking / Cloud.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . -l 5500",
+    "dev": "npx live-server --port=5500"
+  },
+  "author": "Sbongakonke Shozi",
+  "license": "UNLICENSED"
+}

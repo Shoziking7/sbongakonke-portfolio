@@ -1,0 +1,10 @@
+Add project screenshots/mockups here, e.g.:
+
+    cv4life.png
+    student-attendance-system.png
+    book-shop.png
+
+Then in js/script.js you can extend the PROJECTS array with an "image"
+field and update the .project-media / modal-shot rendering to use
+<img src="assets/images/your-file.png" alt="..."> instead of the
+placeholder icon/box.

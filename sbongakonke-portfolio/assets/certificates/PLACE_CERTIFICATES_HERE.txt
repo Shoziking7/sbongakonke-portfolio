@@ -1,0 +1,9 @@
+Add certificate images/PDF exports here, e.g.:
+
+    ndg-linux-unhatched.png
+    intro-to-cybersecurity.png
+
+Then update the CERTS array in js/script.js to reference them (add an
+"image" field) and adjust the .cert-badge / cert card markup to display
+a thumbnail, plus set "verifyUrl" once you have a real Credly/Cisco
+verification link — never invent one.
